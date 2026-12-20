@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+ <header class="header">
+
+        <div class="logo">WeatherApp</div>
+
+        <nav class="navigation">
+            <a href="index.html">Сьогодні</a>
+            <a href="forecast.html" class="active">Прогноз</a>
+        </nav>
+
+    </header>
+
+
+    <main class="container forecast-container">
+
+        <h1>Прогноз погоди</h1>
+
+        <section class="search-section">
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Введіть назву міста..."
+                >
+
+                <button id="searchBtn">Знайти</button>
+
+            </div>
+
+        </section>
+
+
+        <p id="message"></p>
+
+        <section class="forecast-section">
+
+            <h2>Динаміка температури (24 год)</h2>
+
+            <div class="chart-container">
+
+                <canvas id="tempChart"></canvas>
+
+            </div>
+
+        </section>
+
+        <section class="forecast-section">
+
+            <h2>По годинах</h2>
+
+            <div class="hourly-grid" id="hourlyForecast">
+
+            </div>
+
+        </section>
+
+
+
+        <section class="forecast-section">
+
+            <h2>Прогноз на 5 днів</h2>
+
+            <div class="daily-grid" id="dailyForecast">
+
+            </div>
+
+        </section>
+
+    </main>
+
+     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script type="module" src="./js/forecast.js"></script>
+</body>
+</html>

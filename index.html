@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    
+  <header class="header">
+        <div class="logo">WeatherApp</div>
+
+        <nav class="navigation">
+            <a href="./index.html" class="active">Сьогодні</a>
+            <a href="./forecast.html">Прогноз</a>
+        </nav>
+    </header>
+
+
+    <main class="container">
+
+        <section class="search-section">
+            <h1>Дізнайся погоду у своєму місті</h1>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Введіть назву міста..."
+                >
+
+                <button id="searchBtn">Знайти</button>
+            </div>
+        </section>
+
+
+        <p id="message"></p>
+
+
+        <section class="weather-card" id="weatherCard">
+
+            <div class="weather-info">
+
+                <div>
+                    <h2 id="cityName">Київ, UA</h2>
+                    <p id="weatherDescription">Завантаження...</p>
+                </div>
+
+                <img
+                    id="weatherIcon"
+                    src=""
+                    alt="Іконка погоди"
+                >
+
+            </div>
+
+
+            <div class="temperature">
+                <span id="temperature">--°C</span>
+                <p>Відчувається як <span id="feelsLike">--°C</span></p>
+            </div>
+
+
+            <div class="weather-details">
+
+                <div class="detail">
+                    <span> Вологість</span>
+                    <strong id="humidity">--%</strong>
+                </div>
+
+                <div class="detail">
+                    <span> Вітер</span>
+                    <strong id="wind">-- м/с</strong>
+                </div>
+
+                <div class="detail">
+                    <span> Тиск</span>
+                    <strong id="pressure">-- гПа</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+ <script type="module" src="./js/main.js"></script>
+</body>
+</html>
